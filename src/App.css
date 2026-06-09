@@ -1,0 +1,113 @@
+body{
+  margin:0;
+  font-family:Arial;
+}
+
+.light{
+  background:#f4f4f4;
+  color:black;
+}
+
+.dark{
+  background:#081633;
+  color:white;
+}
+
+.container{
+  min-height:100vh;
+  padding:20px;
+  text-align:center;
+}
+
+.themeBtn{
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+  margin-bottom:20px;
+}
+
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.box{
+  width:200px;
+  padding:15px;
+  border-radius:12px;
+  background:#1b2a47;
+  color:white;
+}
+
+.box h2{
+  color:#42b7ff;
+}
+
+.search{
+  width:300px;
+  padding:12px;
+  margin:20px;
+}
+
+.form{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:20px;
+}
+
+.form input{
+  padding:10px;
+}
+
+.form button{
+  padding:10px 20px;
+}
+
+.grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.card{
+  width:320px;
+  background:white;
+  color:black;
+  padding:15px;
+  border-radius:15px;
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.cartBtn,
+.favBtn,
+.deleteBtn{
+  width:100%;
+  margin-top:8px;
+  padding:10px;
+  border:none;
+  color:white;
+  border-radius:8px;
+}
+
+.cartBtn{
+  background:green;
+}
+
+.favBtn{
+  background:orange;
+}
+
+.deleteBtn{
+  background:red;
+}
